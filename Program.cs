@@ -6,9 +6,9 @@ namespace AdventOfCode
     {
         static void Main()
         {
-            //Day2P1();
-            //Day2P2();
-            Day3P1();
+            //Day2P1(); // Works
+            //Day2P2(); // Does not Work
+            Day3P1(); // Works
         }
 
         static void Day2P1()
